@@ -1,0 +1,1 @@
+<?php require __DIR__.'/inc.php';unset($_SESSION['adm'],$_SESSION['adm_t'],$_SESSION['anext']);session_regenerate_id(true);flash('Bạn đã đăng xuất khỏi khu vực quản trị.');header('Location: dang-nhap.php');exit;

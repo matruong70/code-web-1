@@ -1,0 +1,4 @@
+Ảnh sản phẩm thật (tùy chọn) cho banner Nike giữa trang chủ:
+  sp-1.jpg  sp-2.jpg  sp-3.jpg  (3 ô sản phẩm từ trái sang phải)
+Ảnh vuông, khuyên dùng 600x600 px (.jpg .jpeg .png .webp). Chỉ dùng ảnh bạn được Nike hoặc đơn vị quảng cáo cho phép.
+Không có ảnh thì website hiện hình minh họa trong assets/img/ad/.

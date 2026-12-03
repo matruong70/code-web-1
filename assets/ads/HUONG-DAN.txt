@@ -1,0 +1,11 @@
+Banner quảng cáo hai bên trang (hiện khi màn hình rộng từ 1600px).
+Chép ảnh vào thư mục này với đúng tên để thay thẻ mẫu:
+  trai-1.jpg  trai-2.jpg  (cột trái, trên và dưới)
+  phai-1.jpg  phai-2.jpg  (cột phải, trên và dưới)
+Định dạng .jpg .jpeg .png .webp .gif; khuyên dùng 400x500 px. Bấm vào banner sẽ mở trang Liên hệ.
+Không có ảnh thì website tự hiện thẻ quảng cáo mẫu (sửa nội dung trong hàm side_ads() ở config.php).
+
+Ảnh hiện có: trai-1 (áo sân nhà), trai-2 (áo tập) – adidas; phai-1 (Jordan), phai-2 (giày tennis) – Nike. Chữ trên banner sửa trong hàm side_ads() ở config.php.
+Chỉ dùng ảnh bạn được hãng hoặc đơn vị quảng cáo cho phép; đây là banner minh họa cho đồ án.
+
+Quy ước theo tên file ảnh gốc: áo sân nhà→adidas/sp-1 & trai-1; áo đấu trẻ em→adidas/sp-2; áo bản đặc biệt→adidas/sp-3; áo tập→adidas/sp-4 & trai-2; giày tenis→nike/sp-1 & phai-2; JORDAN SIXTY PLUS LOW→nike/sp-2 & phai-1; 1→nike/sp-3.

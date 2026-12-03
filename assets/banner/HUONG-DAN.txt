@@ -1,0 +1,1 @@
+Đặt ảnh banner (jpg/png/webp, khoảng 1920x800) vào thư mục này; ảnh sẽ tự thành các slide.

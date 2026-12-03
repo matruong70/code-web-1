@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220">
+<defs><clipPath id="c"><path d="M66 26 L62 90 L62 196 Q100 204 138 196 L138 90 L134 26 Q100 52 66 26 Z"/><path d="M66 26 L14 62 L36 104 L62 90 Z"/><path d="M134 26 L186 62 L164 104 L138 90 Z"/></clipPath>
+<linearGradient id="sh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".14"/><stop offset="1" stop-color="#000" stop-opacity=".18"/></linearGradient></defs>
+<path d="M66 26 L62 90 L62 196 Q100 204 138 196 L138 90 L134 26 Q100 52 66 26 Z" fill="#f4f6f9"/><path d="M66 26 L14 62 L36 104 L62 90 Z" fill="#2c5fd3"/><path d="M134 26 L186 62 L164 104 L138 90 Z" fill="#2c5fd3"/>
+<g clip-path="url(#c)"><rect x="40" y="104" width="120" height="16" fill="#2c5fd3" opacity=".9"/><rect width="200" height="220" fill="url(#sh)"/>
+<path d="M66 26 L62 90 M134 26 L138 90" stroke="#000" stroke-opacity=".14" stroke-width="2" fill="none"/></g>
+<path d="M14 62 L36 104 M186 62 L164 104" stroke="#2c5fd3" stroke-width="7" stroke-linecap="round" fill="none"/>
+<path d="M62 196 Q100 204 138 196" stroke="#2c5fd3" stroke-width="3" fill="none"/>
+<path d="M66 26 Q100 52 134 26" stroke="#2c5fd3" stroke-width="8" stroke-linecap="round" fill="none"/>
+</svg>

@@ -1,0 +1,8 @@
+Ảnh tùy chọn cho trang adidas.php:
+  hero.jpg  (ảnh nền phần đầu trang, khuyên dùng 1200x800; .jpg .jpeg .png .webp)
+Chỉ dùng ảnh/logo bạn được adidas hoặc đơn vị quảng cáo cho phép sử dụng.
+Không có ảnh thì trang tự hiện hình minh họa sân bóng bằng đường nét.
+Ảnh sản phẩm thật (tùy chọn) cho banner adidas giữa trang chủ:
+  sp-1.jpg ... sp-4.jpg  (4 ô sản phẩm từ trái sang phải)
+Ảnh vuông, khuyên dùng 600x600 px. Ảnh nền trang adidas.php: hero.jpg.
+Chỉ dùng ảnh bạn được adidas hoặc đơn vị quảng cáo cho phép.
