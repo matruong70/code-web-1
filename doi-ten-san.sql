@@ -1,0 +1,3 @@
+-- Chỉ cần nếu CSDL cũ đã có sân tên 'Sân A1', 'Sân B1'...: đổi sang 'Camp Nou A1', 'Camp Nou B1'...
+-- phpMyAdmin -> chọn CSDL sancovn -> tab SQL -> dán lệnh dưới rồi Go (hoặc nạp lại du-lieu-mau.sql)
+UPDATE fields SET name=REPLACE(name,'Sân ','Camp Nou ') WHERE name REGEXP '^Sân [ABC][0-9]+$';
